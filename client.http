@@ -1,0 +1,7 @@
+# Variáveis
+
+@baseURL = http://localhost:3000
+
+# Teste do Servidor
+
+GET {{baseURL}}/test
